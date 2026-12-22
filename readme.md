@@ -5,3 +5,7 @@ This is from Feature branch
 This is feature update
 
 This is commit 1
+
+This is commit 2
+
+This is commit 3
